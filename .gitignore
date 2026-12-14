@@ -1,0 +1,11 @@
+build/
+out/
+.vs/
+.vscode/
+.idea/
+CMakeUserPresets.json
+*.ppm
+dist/
+*.exe
+*.zip
+editor_layout.ini
