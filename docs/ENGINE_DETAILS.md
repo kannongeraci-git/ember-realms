@@ -15,7 +15,7 @@ C++20 · OpenGL 4.1 core · SDL2 · GLM · CMake
 | 9. Animation and particles | done | Skeletal animation from glTF (skins, up to 128 bones, GPU skinning in a uniform buffer), clips with cross-fades and 1D blend spaces kept in step, in-place root motion; a CPU particle system (rate, bursts, gravity, drag, size and colour over life, additive or sorted alpha blending, procedural fire/smoke/spark shapes, six presets); flickering lights |
 | 10. Ship a game | done | **Fox & Embers**, a complete little game (title, HUD, pause/settings, win/lose, best time, music and sound); a bot that plays it start to finish; profiling (optional Tracy build); a packaged zip with icon, readme, credits and licences, tested as the real Windows .exe |
 
-![Fox & Embers](docs/milestone10_title.png)
+![Fox & Embers](milestone10_title.png)
 
 ### Milestone 10: Fox & Embers
 
@@ -24,7 +24,7 @@ It's night in the old ruins and the fox's tail-flame is fading. Gather the 24 em
 need a crate to climb, a lift up a tower, and a courtyard patrolled by wardens. **To play: unzip
 `FoxEmbers-1.0.zip` and run `FoxEmbers.exe`.** Everything (models, fonts, music) is inside the exe.
 
-![Fox & Embers gameplay](docs/milestone10_gameplay.png)
+![Fox & Embers gameplay](milestone10_gameplay.png)
 
 The game lives in `games/foxembers` (one file, `src/main.cpp`, about 1,200 lines): it shows what a game on Ember
 looks like - a level built in code, ECS components for embers and wardens, Lua for patrols and the lift, the
@@ -56,7 +56,7 @@ python3 tools/gen_foxembers_audio.py   # regenerates the game's sounds and music
 ```
 
 
-![Milestone 9: an animated fox in Sponza with burning braziers](docs/milestone9_sponza.png)
+![Milestone 9: an animated fox in Sponza with burning braziers](milestone9_sponza.png)
 
 ### Milestone 9: animation and particles
 
@@ -88,9 +88,9 @@ it, runs it back and stops, logging clip weights and particle counts, then print
 `Anim test result: ... -> PASS` when the bones moved, Walk and Run each reached full weight and the braziers'
 particles were drawn.
 
-![Milestone 9: effects in the editor](docs/milestone9_editor.png)
+![Milestone 9: effects in the editor](milestone9_editor.png)
 
-![Milestone 8: the editor](docs/milestone8_editor.png)
+![Milestone 8: the editor](milestone8_editor.png)
 
 ### Milestone 8: building a level without code
 
@@ -117,32 +117,32 @@ Done-test: `EmberSandbox.exe --editor-test` builds a level through the editor's 
 cube, ball, light, a glTF model, a player, duplicate + undo, save), plays it, stops, and prints
 `stop restores the edited scene -> IDENTICAL (PASS)` and `saved level reloads -> PASS`.
 
-![Milestone 7](docs/milestone7_playground.png)
+![Milestone 7](milestone7_playground.png)
 
 Milestone 7 done-test: run `EmberSandbox.exe --save-test`. It builds the playground, saves it, loads it back and
 saves again; the console prints `IDENTICAL (PASS)` when the two files match. The drone and the lift are then moved
 only by Lua (`assets/scripts/drone.lua`, `lift.lua`), and the console prints their positions every second.
 In normal play, **F6** saves the current scene to `saves/scene.json` and **F7** loads it back.
 
-![Milestone 6: physics playground](docs/milestone6_playground.png)
+![Milestone 6: physics playground](milestone6_playground.png)
 
 Milestone 6 done-test: press **4** for the playground and walk into the pyramid, the tower or the wall: the
 character shoves the 20 kg crates over. Left-click shoves whatever the red dot is on, **F** throws a ball, **R**
 resets. Press **2** to walk through Sponza: the building itself is a mesh collider.
 
-![Milestone 5: Sponza](docs/milestone5_sponza.png)
+![Milestone 5: Sponza](milestone5_sponza.png)
 
 Milestone 5 done-test: press **2**. The sun shines through Sponza's open roof, the columns and arches cast
 soft shadows on the floor, the warm point light glows in the middle of the atrium, and the curtains' and
 stone's normal maps catch the light. Move the sun with the **arrow keys** and watch the shadows follow.
 
-![Milestone 4: 10,000 entities](docs/milestone4_stress.png)
+![Milestone 4: 10,000 entities](milestone4_stress.png)
 
 Milestone 4 done-test: press **3** for 10,000 entities (each with Transform, MeshRenderer, Spin and Wave
 components). They render in 2 instanced draw calls; the console prints average FPS and a CPU profile
 every 3 seconds. In a software renderer the engine's CPU work for all 10,000 is about 1.6 ms per frame.
 
-![Milestone 3: Sponza](docs/milestone3_sponza.png)
+![Milestone 3: Sponza](milestone3_sponza.png)
 
 Milestone 3 done-test: press **2** to load the Khronos Sponza atrium (262k triangles, 103 primitives,
 25 textures) and fly through it. Press **1** for the showroom: a milk truck drives in a circle with its
@@ -352,7 +352,7 @@ SceneSerializer::Save(world, "saves/level1.json");
 SceneSerializer::Load(world, "saves/level1.json");
 ```
 
-The whole Lua API is in [docs/LUA_API.md](docs/LUA_API.md).
+The whole Lua API is in [docs/LUA_API.md](LUA_API.md).
 
 ## Ember Realms (in progress)
 
@@ -361,7 +361,7 @@ tactics battles inside bubbles that other players can walk into and join. Design
 "Ember Realms - Game Design & Roadmap" doc. Code in `games/realms`: `shared/` (protocol, movement, zone
 layout), `server/` (RealmsServer, headless), `bots/` (RealmsBots, load test), `client/` (Realms).
 
-![Ember Realms milestone 4](docs/realms_m4.png)
+![Ember Realms milestone 4](realms_m4.png)
 
 **Milestone 1 (done): the online walkaround.** An authoritative 30 Hz server, ENet over UDP, client-side
 prediction with server reconciliation, other players interpolated 100 ms behind, interest management
@@ -380,9 +380,9 @@ smoke, fireflies and falling leaves, synthesised ambience per area plus town mus
 paths (`Zone::FindPath`) all over the valley; with 49 of them spread out each player receives about
 5 KB/s.
 
-![Ember Realms areas](docs/realms_m2_areas.png)
+![Ember Realms areas](realms_m2_areas.png)
 
-![Battle screen themes](docs/realms_m3_arenas.png)
+![Battle screen themes](realms_m3_arenas.png)
 
 **Milestone 4 (done): tactics battles.** The fight on the battle screen is now turn-based, with the rules
 in `shared/Battle.h` used by the server (which decides everything), the client (previews) and the bots:
@@ -425,13 +425,13 @@ in `shared/Battle.h` used by the server (which decides everything), the client (
   screen) and on the battle screen. Your own character is drawn between its 30-a-second movement steps,
   which removes the shake it had while walking.
 
-![Character window](docs/realms_m4_character.png)
+![Character window](realms_m4_character.png)
 
 The open world is drawn without the tiles' honeycomb: plain grass is one mesh instead of a tile each,
 and the bevelled rims of the road and river tiles are covered (`client/Ground.h`), on the battle screen's
 surroundings too.
 
-![Seamless world](docs/realms_m4_world.png)
+![Seamless world](realms_m4_world.png)
 
 In 300 simulated fights per case a lone level-1 hero wins nearly always against 2 level-1 skeletons,
 84-100% against 3 and 25-73% against 4 (by class); at level 5 it wins 93-99% against 4. With 49 bots fighting alongside a player the
